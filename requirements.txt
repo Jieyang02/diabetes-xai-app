@@ -7,3 +7,4 @@ dice-ml
 matplotlib
 scikit-learn
 lightgbm
+imbalanced-learn

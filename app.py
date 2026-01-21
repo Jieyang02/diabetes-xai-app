@@ -41,7 +41,7 @@ def load_assets():
         data = pd.read_csv('train_sample.csv') 
         return model, data
     except FileNotFoundError:
-        st.error("🚨 System Error: Model files ('diabetes_model.pkl' or 'X_train_sample.csv') not found.")
+        st.error("🚨 System Error: Model files ('diabetes_model.pkl' or 'train_sample.csv') not found.")
         st.stop()
 
 model, train_data = load_assets()
